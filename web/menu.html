@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="pt-br" data-bs-theme="auto">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Sistema Comercial</title>
+    <script src="assets/js/color-modes.js"></script>
+    <link href="assets/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <meta name="theme-color" content="#712cf9" />
+    <link href="css/sidebars.css" rel="stylesheet" />
+    <link href="assets2/css/bootstrap.min.css" rel="stylesheet" type="text/css"/>
+    <link href="assets2/icons/bootstrap-icons.css" rel="stylesheet" type="text/css"/>
+    <style>
+      body {
+        overflow: hidden;
+      }
+
+      .sidebar {
+        width: 260px;
+        height: 100vh;
+        border-right: 1px solid #e0e0e0;
+        background: #f8f9fa;
+      }
+
+      iframe {
+        width: 100%;
+        height: 100vh;
+        border: none;
+      }
+
+      .brand-title {
+        font-size: 1.3rem;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+
+  <body>
+    <main class="d-flex flex-nowrap">
+
+      <!-- SIDEBAR -->
+      <div class="sidebar flex-shrink-0 p-3">
+        <a
+          href="#"
+          class="d-flex align-items-center pb-3 mb-3 link-body-emphasis text-decoration-none border-bottom"
+        >
+          <span class="brand-title">Menu</span>
+        </a>
+
+        <ul class="list-unstyled ps-0">
+          <li class="mb-1">
+            <button
+              class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+              data-bs-toggle="collapse"
+              data-bs-target="#home-collapse"
+              aria-expanded="false"
+            >
+              Cliente
+            </button>
+            <div class="collapse show" id="home-collapse">
+              <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                <li>
+                  <a
+                    href="cliente/consultarCliente/cliConsultaGeral.jsp"
+                    target="principal_frame"
+                    class="link-body-emphasis d-inline-flex text-decoration-none rounded"
+                    >Consultar</a>
+                </li>
+                <li>
+                  <a
+                    href="cliente/consultarCliente/consulta_nome.html"
+                    target="principal_frame"
+                    class="link-body-emphasis d-inline-flex text-decoration-none rounded"
+                    >Consultar Nome</a>
+                </li>
+                <li>
+                  <a
+                    href="cliente/cadastrarCliente/index.html"
+                    target="principal_frame"
+                    class="link-body-emphasis d-inline-flex text-decoration-none rounded"
+                    >Cadastrar</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </li>
+          <li class="mb-1">
+            <button
+              class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+              data-bs-toggle="collapse"
+              data-bs-target="#dashboard-collapse"
+              aria-expanded="false"
+            >
+              Pedidos
+            </button>
+            <div class="collapse" id="dashboard-collapse">
+              <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                <li>
+                  <a
+                    href="pedido/consultaPedido/consultaGeralPedido.jsp"
+                    target="principal_frame"
+                    class="link-body-emphasis d-inline-flex text-decoration-none rounded"
+                    >Consultar</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="pedido/consultaPedido/con_pedido_id.html"
+                    target="principal_frame"
+                    class="link-body-emphasis d-inline-flex text-decoration-none rounded"
+                    >Consulta por Nº</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="pedido/cadastrarPedido/consultaNome.jsp"
+                    target="principal_frame"
+                    class="link-body-emphasis d-inline-flex text-decoration-none rounded"
+                    >Fazer Pedido</a>
+                </li>
+              </ul>
+            </div>
+          </li>
+          <li class="mb-1">
+            <button
+              class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+              data-bs-toggle="collapse"
+              data-bs-target="#orders-collapse"
+              aria-expanded="false"
+            >
+              Produto
+            </button>
+            <div class="collapse" id="orders-collapse">
+              <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                <li>
+                  <a
+                    href="produto/cadastrarProd/index.html"
+                    target="principal_frame"
+                    class="link-body-emphasis d-inline-flex text-decoration-none rounded"
+                    >Cadastrar</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="produto/consultarProd/prodConsultaGeral.jsp"
+                    target="principal_frame"
+                    class="link-body-emphasis d-inline-flex text-decoration-none rounded"
+                    >Consultar</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </li>
+          <li class="mb-1">
+            <button
+              class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+              data-bs-toggle="collapse"
+              data-bs-target="#ven-collapse"
+              aria-expanded="false"
+            >
+              Vendedor
+            </button>
+            <div class="collapse" id="ven-collapse">
+              <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                <li>
+                  <a
+                    href="vendedor/cadastrarVendedor/index.html"
+                    target="principal_frame"
+                    class="link-body-emphasis d-inline-flex text-decoration-none rounded"
+                    >Cadastrar</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="vendedor/consultarVendedor/venConsultaGeral.jsp"
+                    target="principal_frame"
+                    class="link-body-emphasis d-inline-flex text-decoration-none rounded"
+                    >Consultar</a>
+                </li>
+              </ul>
+            </div>
+          </li>
+          <li class="mb-1">
+            <button
+              class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+              data-bs-toggle="collapse"
+              data-bs-target="#cor-collapse"
+              aria-expanded="false"
+            >
+              Cor
+            </button>
+            <div class="collapse" id="cor-collapse">
+              <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                <li>
+                  <a
+                    href="cor/cadastrarCor/index.html"
+                    target="principal_frame"
+                    class="link-body-emphasis d-inline-flex text-decoration-none rounded"
+                    >Cadastrar</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="cor/consultaCor/corConsultaGeral.jsp"
+                    target="principal_frame"
+                    class="link-body-emphasis d-inline-flex text-decoration-none rounded"
+                    >Consultar</a>
+                </li>
+              </ul>
+            </div>
+          </li>
+          <li class="border-top my-3"></li>
+          <li>
+                <a
+                  href="login/logout.jsp"
+                  class="link-body-emphasis d-inline-flex text-decoration-none rounded"
+                  target="_top"
+                  >Sair da conta</a
+                >
+          </li>
+        </ul>
+      </div>
+    </main>
+
+    <script
+      src="assets/dist/js/bootstrap.bundle.min.js"
+    ></script>
+    <script src="css/sidebars.js"></script>
+  </body>
+</html>
