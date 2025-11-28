@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Vendedor</title>
+    <link href="../../assets2/css/bootstrap.min.css" rel="stylesheet" type="text/css"/>
+    <link href="../../assets2/icons/bootstrap-icons.css" rel="stylesheet" type="text/css"/>
+
+</head>
+
+<body class="bg-light">
+
+<div class="container py-5 d-flex justify-content-center">
+
+    <div class="card shadow-sm" style="max-width: 500px; width: 100%;">
+        <div class="card-body">
+
+            <h3 class="text-center mb-4">
+                <i class="bi bi-person-plus"></i> Cadastro de Vendedor
+            </h3>
+
+            <form method="post" action="cadastroVendedor.jsp">
+
+                <div class="mb-3">
+                    <label class="form-label">Nome do Vendedor:</label>
+                    <input type="text" name="nome" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Email do Vendedor:</label>
+                    <input type="email" name="email" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Telefone do Vendedor:</label>
+                    <input type="text" name="telefone" class="form-control" required>
+                </div>
+
+                <div class="d-grid">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="bi bi-check-circle"></i> Cadastrar
+                    </button>
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
+
